@@ -1,0 +1,180 @@
+.header1_div{
+    height: 30px;
+    background-color: rgb(10, 236, 10);
+    width: 100%;
+}
+
+.header1_div h4{
+    color: white;
+    margin-left: 60%;
+}
+
+.header2_div{
+    background-color: rgb(83, 131, 191);
+    height: 50px;
+    display: flex;
+}
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 20px;
+}
+.nav ul{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav li {
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+    transition: 0.3s;
+    list-style: none;
+    
+}
+
+/* COOL UNDERLINE EFFECT */
+.nav li::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: green;
+    transition: 0.3s;
+}
+
+.nav li:hover::after {
+    width: 100%;
+}
+
+.nav li:hover {
+    color: green;
+}
+
+
+
+.login_btn{
+    
+    height: 30px;
+    width: 60px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 1000px;
+}
+.login_btn:hover{
+    background-color: rgb(0, 21, 255);
+    color: #f5f5f5;
+    transition: ease-in;
+    transform: translateX( -3px);
+}
+
+.register_btn{
+    
+    height: 30px;
+    width: 80px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register_btn:hover{
+    background-color: red;
+    transform: translateX( -3px);
+}
+
+.body_div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    grid-template-rows: repeat(2, auto);   /* 2 rows */
+    background-color: #f5f5f5;
+    justify-items: center;
+    gap: 5px; /* ✅ correct place */
+    padding: 20px;
+
+    border-bottom: 10px solid #ccc; /* ✅ fixed */
+}
+
+.card {
+    background-color: #fff;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    padding: 20px;
+    width: 400px; /* helps control spacing */
+}
+/*🎯 What changed
+✅ Moved gap to .body_div
+✅ Removed invalid justify-items from .card
+✅ Fixed border-bottom
+✅ Cleaned syntax errors
+🔥 Result
+Cards will now be closer together
+Layout stays 3 × 2
+No CSS errors ✅
+🚀 Extra (optional hover effect)*/
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/*If you want next level UI 🔥:
+
+Equal card heights
+Add product name & price
+Make it responsive (mobile friendly)
+
+Just tell me 👍*/
+    
+.card-btn1:hover{
+     
+    background-color: rgb(2, 50, 8);
+    color: rgb(2, 2, 2);
+    font-weight: bold;
+    cursor: pointer;
+    
+
+}
+
+ footer {
+    background-color: #0deeee;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+}
+.platform ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+    .platform ul li img {
+        width: 30px;
+        transition: 0.3s;
+    }
+
+.platform ul li img:hover {
+    transform: scale(1.2);
+}
+
+/* COPYRIGHT TEXT */
+footer p {
+    font-size: 14px;
+}
